@@ -7,6 +7,7 @@ Larger projects have their own repositories with more detailed documentation. Li
 
 - [Waveform Generator](#waveform-generator) - STM32-controlled power supply and analog waveform generator.
 - [Subsystem A (RF Receiver Chain)](#subsystem-a-rf-receiver-chain) - Discrete BJT Quadrature Mixer and RX Filter board.
+- [Desk Clock Timer](#desk-clock-timer) - STM32-controlled Bluetooth smart desk clock and Pomodoro timer with media display.
 - [Drone Brushless DC Motor Controller](#drone-brushless-dc-motor-controller) - Three-phase sensorless BLDC motor controller.
 - [LED Heart Keychain](#led-heart-keychain) - Compact heart-shaped LED array keychain.
 
@@ -46,6 +47,24 @@ This subsystem implements the RX Filter and Quadrature Mixer as part of the rece
 <div align="left">
   <img src="https://raw.githubusercontent.com/wavius/Subsystem-A-ECE295/main/assets/images/sysA_pcb.jpg" alt="Subsystem A PCB" width="800px">
 </div>
+<br>
+
+---
+
+## Desk Clock Timer
+
+[GitHub Repository](https://github.com/Drmarbles5/Desk-Clock-Timer-Thing)
+
+Compact Bluetooth desk clock that combines Pomodoro timing, and media display.
+- Full-speed USB interface for time sync and alarm setup.
+- Bluetooth conectivity for timer and media updates.
+- E-ink display to show the clock, Pomodoro timer, and live Spotify/media information, driven directly by the STM32.
+- 4200 mAh lithium battery rechargeable via USB-C for portability.
+
+<details>
+  <summary>PCB render coming soon</summary>
+</details>
+
 <br>
 
 ---
