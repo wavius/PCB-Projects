@@ -61,10 +61,11 @@ Compact Bluetooth desk clock that combines Pomodoro timing, and media display.
 - E-ink display to show the clock, Pomodoro timer, and live Spotify/media information, driven directly by the STM32.
 - 4200 mAh lithium battery rechargeable via USB-C for portability.
 
-<details>
-  <summary>PCB render coming soon</summary>
-</details>
-
+<br>
+<div align="left">
+  <img src="https://raw.githubusercontent.com/Drmarbles5/Desk-Clock-Timer-Thing/main/assets/PCB3D.png" alt="Desk Clock Timer PCB 3D" width="800px">
+  <img src="https://raw.githubusercontent.com/Drmarbles5/Desk-Clock-Timer-Thing/main/assets/PCB.jpg" alt="Desk Clock Timer PCB" width="800px">
+</div>
 <br>
 
 ---
