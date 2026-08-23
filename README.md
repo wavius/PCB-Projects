@@ -63,7 +63,6 @@ Compact Bluetooth desk clock that combines Pomodoro timing, and media display.
 
 <br>
 <div align="left">
-  <img src="https://raw.githubusercontent.com/Drmarbles5/Desk-Clock-Timer-Thing/main/assets/PCB3D.png" alt="Desk Clock Timer PCB 3D" width="800px">
   <img src="https://raw.githubusercontent.com/Drmarbles5/Desk-Clock-Timer-Thing/main/assets/PCB.jpg" alt="Desk Clock Timer PCB" width="800px">
 </div>
 <br>
