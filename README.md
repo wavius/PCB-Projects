@@ -57,7 +57,7 @@ This subsystem implements the RX Filter and Quadrature Mixer as part of the rece
 
 Compact Bluetooth desk clock that combines Pomodoro timing, and media display.
 - Full-speed USB interface for time sync and alarm setup.
-- Bluetooth conectivity for timer and media updates.
+- Bluetooth Low Energy conectivity for timer and media updates using a meander antenna.
 - E-ink display to show the clock, Pomodoro timer, and live Spotify/media information, driven directly by the STM32.
 - 4200 mAh lithium battery rechargeable via USB-C for portability.
 
